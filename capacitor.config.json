@@ -1,0 +1,10 @@
+{
+  "appId": "com.myriam.hollowlane",
+  "appName": "Beneath Hollow Lane",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#000000"
+  }
+}
